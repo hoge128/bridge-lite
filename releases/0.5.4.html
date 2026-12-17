@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BridgeLite 0.5.4 Release Notes</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; font-size: 13px; margin: 0; padding: 12px 16px; color: #1d1d1f; }
+    h2 { font-size: 15px; margin: 0 0 8px; }
+    h3 { font-size: 12px; font-weight: 600; margin: 12px 0 4px; color: #555; text-transform: uppercase; letter-spacing: 0.04em; }
+    ul { margin: 0 0 4px; padding-left: 18px; }
+    li { margin: 2px 0; }
+    .lang-divider { border: none; border-top: 1px solid #e0e0e0; margin: 16px 0; }
+  </style>
+</head>
+<body>
+
+<!-- English -->
+<h2>BridgeLite 0.5.4</h2>
+
+<p>Ratings on DNG files now stay put, filters and search have been reworked, and large folders scroll more smoothly. This release also fixes many bugs found in testing.</p>
+
+<h3>Ratings</h3>
+<ul>
+  <li>Fixed: ratings on DNG files that already contain XMP (iPhone, Leica, DxO and others) disappeared when the folder was opened again. DNG ratings are now written inside the file, the same way Lightroom and Bridge do it. Ratings that earlier versions saved in a <code>.xmp</code> file next to the DNG are still read</li>
+  <li>Writing ratings into a JPEG or a <code>.xmp</code> file no longer removes the file's permissions or its Finder tags and comments</li>
+  <li>If a rating can't be written (for example on a read-only card), the photo goes back to its previous rating and a message tells you how many files failed. Before, the rating looked applied but was gone the next time you opened the folder</li>
+  <li>Redo (<strong>⇧⌘Z</strong>) now works for ratings, labels, flags, captions, and deletions</li>
+</ul>
+
+<h3>Filters and search</h3>
+<ul>
+  <li>Checking an item now always means "show only these". Right-click an item to exclude it, or ⌥-click to show only that item. Each item shows how many photos match, and the active conditions appear as chips above the grid</li>
+  <li>File Type has an <strong>Auto</strong> row and rows for Developed, SOOC, and RAW. The topmost type you select is shown as the group's photo</li>
+  <li>Calendar: click a day once to show only that day, click another day to make a range, ⇧-click to extend it. The count on each day now matches what you get when you select it, and date filtering is much faster in large folders</li>
+  <li>Search opens from the magnifier button or <strong>⌘F</strong>. As you type, it suggests matching cameras, lenses, and photographers</li>
+  <li>Searching no longer switches to showing all files individually. A group appears if the name or caption of any of its files matches</li>
+  <li>⌘A, ⌘C, ⌘V, ⌘Z and the other editing keys now work inside the search field instead of acting on the photos</li>
+</ul>
+
+<h3>Focus and clipping</h3>
+<ul>
+  <li>When you zoom in with focus peaking or clipping on, BridgeLite recalculates the visible area at full resolution once you stop moving, so the overlay stays sharp at any zoom. While you zoom or pan, the overlay fades</li>
+  <li>Analyzing very large files uses far less memory (about 1 GB instead of up to 5 GB for a 60-megapixel photo)</li>
+  <li>Fixed a crash when the JPEG on screen was overwritten by another app while clipping was shown</li>
+</ul>
+
+<h3>Faster</h3>
+<ul>
+  <li>Scrolling down through large folders no longer slows down</li>
+  <li>The scroll bar keeps up while a large folder is still loading</li>
+  <li>EXIF and XMP are read only from the parts of the file that hold them, so folders on SD cards load faster</li>
+  <li>Switching between the library and the filmstrip is quicker</li>
+</ul>
+
+<h3>Status bar and settings</h3>
+<ul>
+  <li>The status bar shows how many photos are shown and their total size, plus the number and size of all files in those groups. With two or more photos selected, it also shows the selection</li>
+  <li>Settings has been redesigned with a sidebar and short demos that show what each option does</li>
+  <li>You can choose separately which view Space and double-click open</li>
+  <li>Copy, Drag &amp; Drop, and Delete each let you choose Representative, Entire group, or Ask each time</li>
+  <li>Removed the settings for automatic full screen in the single-photo view, for preventing deletion there, and for hiding the top buttons (they now always hide when the mouse is still)</li>
+</ul>
+
+<h3>Deleting</h3>
+<ul>
+  <li>Deleting many photos in a row no longer freezes the app. Photos leave the grid right away and move to the Trash in the background</li>
+  <li>Undo selects the photos it brings back. Deleting the last photo in the single-photo view returns you to the grid</li>
+  <li>In compare view, deleting removes only the file in that column</li>
+  <li>Deleting a photo no longer changes which photo represents other, unrelated groups</li>
+  <li>Deleting only the JPEG no longer moves the <code>.xmp</code> file it shares with the RAW</li>
+</ul>
+
+<h3>Grouping and metadata</h3>
+<ul>
+  <li>Symbolic links inside a folder no longer make the same photo appear twice</li>
+  <li>A RAW whose shooting time can't be read no longer joins an unrelated group. Shooting times are now read from Leica RWL and Hasselblad FFF files</li>
+  <li>An export without EXIF now joins the group whose photo looks most like it, not the first one that was close enough</li>
+  <li>Canon CR3: exposure, aperture, and focal length now show units, and the photographer (Artist) is read</li>
+  <li>The type badge on thumbnails now matches the File Type filter and the info panel</li>
+</ul>
+
+<h3>Other fixes</h3>
+<ul>
+  <li><strong>Show in Finder</strong> now selects every selected photo in Finder, not just the one you right-clicked</li>
+  <li>Sharing with AirDrop sends only the image, so transfers to iPhone no longer fail</li>
+  <li>App icons are shown again in the <strong>Open With</strong> menu</li>
+  <li>Holding an arrow key now keeps the selection in view without overshooting</li>
+  <li>Double-clicking a portrait photo to view it at 100% showed it at 150%</li>
+  <li>If the photo you are viewing is moved or deleted in Finder, the next photo is shown</li>
+  <li>Opening a recent folder that no longer exists shows a message and removes it from the list. If the disk holding the folder is ejected, the grid stays and the folder is rescanned when the disk returns</li>
+  <li>The menu bar no longer shows two View menus</li>
+  <li>Fixed untranslated text and inconsistent wording in the Japanese interface</li>
+</ul>
+
+<hr class="lang-divider">
+
+<!-- 日本語 -->
+<h2>BridgeLite 0.5.4</h2>
+
+<p>DNG に付けた評価が消えないようになり、絞り込みと検索を作り直し、大きなフォルダのスクロールを軽くしました。テストで見つけた多数の不具合も直しています。</p>
+
+<h3>評価</h3>
+<ul>
+  <li>XMP を持つ DNG（iPhone・Leica・DxO など）に付けた評価が、フォルダを開き直すと消えていた問題を修正しました。DNG の評価は Lightroom・Bridge と同じくファイルの中に書きます。これまでの版が DNG の隣の <code>.xmp</code> に書いた評価もそのまま読みます</li>
+  <li>JPEG や <code>.xmp</code> に評価を書いたとき、ファイルの権限や Finder のタグ・コメントが消えないようにしました</li>
+  <li>読み取り専用のカードなどで評価を書けなかったときは、表示を元の評価に戻し、書けなかったファイルの数を知らせます。これまでは付いたように見えて、開き直すと消えていました</li>
+  <li>レーティング・ラベル・フラグ・キャプション・削除を、やり直し（<strong>⇧⌘Z</strong>）できるようにしました</li>
+</ul>
+
+<h3>絞り込みと検索</h3>
+<ul>
+  <li>チェックした項目の写真だけを表示する、に統一しました。右クリックで「これを除く」、⌥クリックで「これだけ表示」です。項目ごとに件数を出し、効いている条件はグリッドの上にチップで並べます</li>
+  <li>ファイル種別は「自動」と、現像済み・カメラ出力・RAW の行に分けました。選んだ中でいちばん上の種類がグループの表に出ます</li>
+  <li>カレンダーは、1 回目のクリックでその日だけ、別の日をクリックすると範囲、⇧クリックで範囲を伸ばします。日ごとの件数は、その日を選んだときの件数と一致するようにしました。大きなフォルダでの日付の絞り込みも大幅に速くなりました</li>
+  <li>検索は虫眼鏡のボタンか <strong>⌘F</strong> で開きます。入力した文字に合うカメラ・レンズ・撮影者を候補に出します</li>
+  <li>検索中にすべてのファイルを個別表示に切り替えるのをやめました。グループ内のどれかのファイルの名前かキャプションが合えば、そのグループを表示します</li>
+  <li>検索欄の中で ⌘A・⌘C・⌘V・⌘Z などの編集キーが、写真ではなく入力欄に効くようにしました</li>
+</ul>
+
+<h3>フォーカスと白飛び・黒つぶれ</h3>
+<ul>
+  <li>拡大したときは、動きが止まってから見えている範囲だけをフル解像度で計算し直すので、どの倍率でも表示が粗くなりません。拡大や移動の間は表示を薄くします</li>
+  <li>大きな写真の解析に使うメモリを大幅に減らしました（6,000 万画素で最大 5 GB ほど → 1 GB ほど）</li>
+  <li>白飛び・黒つぶれを表示中に、ほかのアプリが表示中の JPEG を上書きするとクラッシュする問題を修正しました</li>
+</ul>
+
+<h3>速さ</h3>
+<ul>
+  <li>大きなフォルダで下へスクロールしていくと重くなる問題を直しました</li>
+  <li>大きなフォルダの読み込み中も、スクロールバーが遅れずに動くようにしました</li>
+  <li>EXIF・XMP はファイルの必要な部分だけを読むようにし、SD カードのフォルダを速く開けるようにしました</li>
+  <li>ライブラリとフィルムストリップの切り替えを速くしました</li>
+</ul>
+
+<h3>ステータスバーと設定</h3>
+<ul>
+  <li>ステータスバーに、表示中の写真の枚数と容量、それらのグループに含まれる全ファイルの数と容量を出します。2 枚以上選んでいるときは、選択分も出します</li>
+  <li>設定画面をサイドバー付きに作り直し、各設定の動きを短いデモで見られるようにしました</li>
+  <li>Space とダブルクリックで開くビューを、それぞれ選べるようにしました</li>
+  <li>コピー・ドラッグ＆ドロップ・削除の範囲を、それぞれ「代表のみ」「グループ全体」「毎回確認」から選べます</li>
+  <li>単体ビューの自動フルスクリーン・削除の禁止・上部ボタンの自動非表示の設定を廃止しました（上部ボタンは、マウスを止めると常に隠れます）</li>
+</ul>
+
+<h3>削除</h3>
+<ul>
+  <li>続けて何枚も削除しても固まらないようにしました。写真はすぐ一覧から外れ、ゴミ箱への移動は裏で行います</li>
+  <li>取り消し（Undo）で戻した写真を選択します。単体ビューで最後の 1 枚を削除すると一覧に戻ります</li>
+  <li>比較ビューで削除すると、その列のファイルだけを削除します</li>
+  <li>削除したときに、関係のないグループの表に出る写真が入れ替わらないようにしました</li>
+  <li>JPEG だけを削除したとき、RAW と共有している <code>.xmp</code> をゴミ箱へ移さないようにしました</li>
+</ul>
+
+<h3>グループとメタデータ</h3>
+<ul>
+  <li>フォルダ内のシンボリックリンクで、同じ写真が 2 回並ばないようにしました</li>
+  <li>撮影時刻を読めない RAW が、関係のないグループに入らないようにしました。Leica RWL と Hasselblad FFF の撮影時刻を読めるようにしました</li>
+  <li>EXIF のない書き出しは、最初に見つかった似ているグループではなく、いちばん似ている写真のグループに入れるようにしました</li>
+  <li>Canon CR3 の露出時間・F 値・焦点距離に単位を付け、撮影者（Artist）を読めるようにしました</li>
+  <li>サムネイルの種別バッジを、ファイル種別の絞り込みや情報パネルと同じ判定にしました</li>
+</ul>
+
+<h3>その他の修正</h3>
+<ul>
+  <li><strong>「Finder に表示」</strong>で、右クリックした 1 枚だけでなく、選択中の写真をすべて Finder で選択するようにしました</li>
+  <li>AirDrop での共有は画像だけを送るようにし、iPhone への転送が失敗しないようにしました</li>
+  <li><strong>「このアプリケーションで開く」</strong>のメニューにアプリのアイコンが出るようにしました</li>
+  <li>矢印キーを押し続けたとき、選択が行き過ぎずに画面内に収まるようにしました</li>
+  <li>縦位置の写真をダブルクリックで 100% 表示にすると 150% になっていた問題を修正しました</li>
+  <li>単体ビューで見ている写真が Finder で移動・削除されたら、次の写真を表示するようにしました</li>
+  <li>最近使ったフォルダが見つからないときは知らせて、一覧から外すようにしました。フォルダのあるディスクが取り出されたときは一覧を残し、ディスクが戻ったら読み直します</li>
+  <li>メニューバーに「表示」が 2 つ並ぶ問題を修正しました</li>
+  <li>日本語の画面に英語のまま出ていた箇所を訳し、言い方のゆれをそろえました</li>
+</ul>
+
+</body>
+</html>

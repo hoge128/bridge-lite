@@ -2,7 +2,19 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>BridgeLite</title>
-                                                        <item>
+                                                                <item>
+            <title>0.5.4</title>
+            <pubDate>Thu, 17 Dec 2026 21:47:38 +0900</pubDate>
+            <link>https://hoge128.github.io/bridge-lite/</link>
+            <sparkle:releaseNotesLink>https://hoge128.github.io/bridge-lite/releases/0.5.4.html</sparkle:releaseNotesLink>
+            <sparkle:fullReleaseNotesLink>https://hoge128.github.io/bridge-lite/releases/0.5.4.html</sparkle:fullReleaseNotesLink>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/hoge128/bridge-lite/releases/download/mac%2Fv0.5.4/BridgeLite-0.5.4.dmg" length="8063702" type="application/octet-stream" sparkle:edSignature="YEpQLyH1JA0UVvjMIWg7lxuRsZPnUWeqy6vX3d6ONBHPdYDidkRzIzj+gT9/8//swQvYB7ArG3Eo3Fv4ME0pCg=="/>
+        </item>
+<item>
             <title>0.5.3</title>
             <pubDate>Mon, 16 Nov 2026 01:48:33 +0900</pubDate>
             <link>https://hoge128.github.io/bridge-lite/</link>
