@@ -3,11 +3,11 @@
 RAW+JPG 同時撮影のセレクト作業のための、軽量な写真ビュワー（macOS / iPhone / iPad）。
 A lightweight photo viewer for culling RAW+JPG shoots on macOS, iPhone and iPad.
 
-- 公式サイト / Website: https://hoge128.github.io/bridge-lite/
-- ドキュメント: https://hoge128.github.io/bridge-lite/manual/ja/
-- Documentation: https://hoge128.github.io/bridge-lite/manual/en/
+- 公式サイト / Website: https://bridgelite.itotsum.com/
+- ドキュメント: https://bridgelite.itotsum.com/manual/ja/
+- Documentation: https://bridgelite.itotsum.com/manual/en/
 - ダウンロード（macOS 直接配布版）/ Download (macOS, direct): https://github.com/hoge128/bridge-lite/releases/latest
-- プライバシーポリシー / Privacy Policy: https://hoge128.github.io/bridge-lite/privacy-policy.html
+- プライバシーポリシー / Privacy Policy: https://bridgelite.itotsum.com/privacy-policy
 
 不具合報告・要望は [Issues](https://github.com/hoge128/bridge-lite/issues) へどうぞ。
 Bug reports and feature requests are welcome in [Issues](https://github.com/hoge128/bridge-lite/issues).
