@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BridgeLite 0.6.0 Release Notes</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; font-size: 13px; margin: 0; padding: 12px 16px; color: #1d1d1f; }
+    h2 { font-size: 15px; margin: 0 0 8px; }
+    h3 { font-size: 12px; font-weight: 600; margin: 12px 0 4px; color: #555; text-transform: uppercase; letter-spacing: 0.04em; }
+    ul { margin: 0 0 4px; padding-left: 18px; }
+    li { margin: 2px 0; }
+    .lang-divider { border: none; border-top: 1px solid #e0e0e0; margin: 16px 0; }
+  </style>
+</head>
+<body>
+
+<!-- English -->
+<h2>BridgeLite 0.6.0</h2>
+
+<p>Photos on NAS and hard disks are easier to work with, and photo grouping has been revised. This release also fixes cases where ratings or shooting data could be lost.</p>
+
+<h3>NAS and hard disks</h3>
+<ul>
+  <li>Photos on screen are loaded first</li>
+  <li>If loading stops because of sleep or a lost connection, it continues from where it left off once reconnected</li>
+  <li>BridgeLite asks before a long load and notifies you when it's done</li>
+  <li>Automatic sleep is prevented while loading (by default, only when connected to power)</li>
+  <li>Saved thumbnails and shooting data still work if the location's path changes</li>
+  <li>Settings has a new NAS &amp; Hard Disks section</li>
+</ul>
+
+<h3>Grouping and sorting</h3>
+<ul>
+  <li>"Flatten" is now "Group by Shot". It is on by default, and photos are arranged the same way as before</li>
+  <li>Different photos, such as ones with the same name in different folders, no longer end up in the same group</li>
+  <li>You can now sort by folder, and sorting in the toolbar is now a single button</li>
+  <li>The 10-level limit on folder depth has been removed</li>
+</ul>
+
+<h3>Ratings and deleting</h3>
+<ul>
+  <li>Fixed: adding a rating could change GPS and other shooting data, or remove other ratings</li>
+  <li>Fixed: quitting while ratings were being saved could lose the changes</li>
+  <li>Undoing a rating now writes it back to the same place it was saved</li>
+  <li>Undoing a deletion now restores the <code>.xmp</code> file too</li>
+  <li>Fixed: deleting several photos in a row in compare view could delete a photo that wasn't shown</li>
+</ul>
+
+<h3>Display</h3>
+<ul>
+  <li>When you close the single-photo view, the photo returns to its place in the grid</li>
+  <li>Long camera and lens names are shown in full in filters and info cards</li>
+  <li>Filter graphs and the calendar show the number of photos</li>
+  <li>Fixed: portrait RAW photos could appear in landscape</li>
+  <li>Fixed: photos added or deleted while a folder was loading could be missing from or remain in the grid</li>
+</ul>
+
+<h3>Language</h3>
+<ul>
+  <li>You can now choose <strong>Use System Language</strong> under Settings → General → Language. Your current language and sort order stay as they are after this update</li>
+</ul>
+
+<hr class="lang-divider">
+
+<!-- 日本語 -->
+<h2>BridgeLite 0.6.0</h2>
+
+<p>NAS と HDD の写真を扱いやすくし、写真のグループ分けを見直しました。評価や撮影情報が失われることがある問題も直しています。</p>
+
+<h3>NAS・HDD</h3>
+<ul>
+  <li>画面に表示されている写真から先に読み込みます</li>
+  <li>スリープや切断で止まっても、つなぎ直すと続きから読み込みます</li>
+  <li>時間のかかるフォルダを開いたときに確認し、読み込みが終わると通知します</li>
+  <li>読み込み中の自動スリープを防ぎます（初期設定では電源につないでいるときだけ）</li>
+  <li>接続先のパスが変わっても、保存したサムネイルと撮影情報を使えます</li>
+  <li>設定に「NAS・HDD」の項目を追加しました</li>
+</ul>
+
+<h3>グループと並び順</h3>
+<ul>
+  <li>「フラット化」を「同一ショットをまとめる」に改めました。初期設定ではオンで、並び方は前と変わりません</li>
+  <li>別のフォルダにある同じ名前の写真などが、同じグループに入らないようにしました</li>
+  <li>並び順に「フォルダ」を追加し、ツールバーの並べ替えを 1 つのボタンにまとめました</li>
+  <li>フォルダの深さの上限（10 段）をなくしました</li>
+</ul>
+
+<h3>評価と削除</h3>
+<ul>
+  <li>評価を付けたときに、GPS などの撮影情報が書き換わったり、ほかの評価が消えたりすることがある問題を直しました</li>
+  <li>評価の保存中にアプリを終了すると、変更が反映されないことがある問題を直しました</li>
+  <li>評価の取り消しで、付けたときと同じ保存場所に書き戻すようにしました</li>
+  <li>削除を取り消したときに、<code>.xmp</code> ファイルも元に戻すようにしました</li>
+  <li>比較ビューで続けて削除したときに、表示していない写真が削除されることがある問題を直しました</li>
+</ul>
+
+<h3>表示</h3>
+<ul>
+  <li>単体ビューを閉じると、写真が一覧のサムネイルの位置へ戻ります</li>
+  <li>フィルタと情報カードで、長いカメラ名・レンズ名を省略せずに表示します</li>
+  <li>フィルタのグラフとカレンダーに、写真の枚数を表示します</li>
+  <li>縦向きの RAW が横向きに表示されることがある問題を直しました</li>
+  <li>読み込み中に追加・削除した写真が、一覧に反映されないことがある問題を直しました</li>
+</ul>
+
+<h3>言語</h3>
+<ul>
+  <li>設定の「一般」→「言語」で、「システム設定に従う」を選べるようになりました。アップデートしても、今の言語と並び順は変わりません</li>
+</ul>
+
+</body>
+</html>
